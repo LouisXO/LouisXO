@@ -25,28 +25,16 @@ Software engineer at [Matroid](https://matroid.com), a computer vision company. 
 
 ## Tools
 
-**Languages**<br>
+**Languages and frameworks**<br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,swift,java,kotlin,cpp,php,html,css,bash&theme=dark">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,swift,java,kotlin,cpp,php,html,css,bash&theme=light" alt="TypeScript, JavaScript, Python, Swift, Java, Kotlin, C++, PHP, HTML, CSS, Bash">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,py,swift,java,kotlin,cpp,php,react,electron,nodejs,express,fastapi,django&theme=dark">
+  <img src="https://skillicons.dev/icons?i=ts,py,swift,java,kotlin,cpp,php,react,electron,nodejs,express,fastapi,django&theme=light" alt="TypeScript, Python, Swift, Java, Kotlin, C++, PHP, React, Electron, Node.js, Express, FastAPI, Django">
 </picture>
 
-**Frontend and apps**<br>
+**Data, ML, cloud and tools**<br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,vue,angular,redux,tailwind,bootstrap,vite,electron,figma&theme=dark">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,redux,tailwind,bootstrap,vite,electron,figma&theme=light" alt="React, Next.js, Vue, Angular, Redux, Tailwind CSS, Bootstrap, Vite, Electron, Figma">
-</picture>
-
-**Backend, data and ML**<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,spring,mongodb,mysql,firebase,pytorch,opencv&theme=dark">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,spring,mongodb,mysql,firebase,pytorch,opencv&theme=light" alt="Node.js, Express, FastAPI, Django, Spring Boot, MongoDB, MySQL, Firebase, PyTorch, OpenCV">
-</picture>
-
-**Cloud and tools**<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,gcp,cloudflare,netlify,docker,kubernetes,nginx,linux,git,gitlab&theme=dark">
-  <img src="https://skillicons.dev/icons?i=aws,gcp,cloudflare,netlify,docker,kubernetes,nginx,linux,git,gitlab&theme=light" alt="AWS, Google Cloud, Cloudflare, Netlify, Docker, Kubernetes, Nginx, Linux, Git, GitLab">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,opencv,mongodb,mysql,aws,gcp,cloudflare,docker,kubernetes,nginx,linux,vite,figma&theme=dark">
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv,mongodb,mysql,aws,gcp,cloudflare,docker,kubernetes,nginx,linux,vite,figma&theme=light" alt="PyTorch, OpenCV, MongoDB, MySQL, AWS, Google Cloud, Cloudflare, Docker, Kubernetes, Nginx, Linux, Vite, Figma">
 </picture>
 
 ## GitHub stats
